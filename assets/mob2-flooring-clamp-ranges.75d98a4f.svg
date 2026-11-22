@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" font-family="Arial, Helvetica, sans-serif" font-size="13">
+  <rect width="900" height="640" fill="#161616"/>
+
+  <!-- The Flooring section of the Machine setup tab -->
+  <rect x="16" y="16" width="868" height="372" rx="6" fill="#212121" stroke="#383838"/>
+  <g fill="none" stroke="#ffffff" stroke-width="1.6">
+    <rect x="38" y="36" width="16" height="16" rx="1.5"/>
+    <path d="M38 44h7v8M45 44v-3M49 36v6h5"/>
+  </g>
+  <text x="66" y="50" font-size="17" font-weight="bold" fill="#ffffff">Flooring</text>
+  <line x1="16" y1="68" x2="884" y2="68" stroke="#383838"/>
+
+  <!-- The value inputs -->
+  <rect x="40" y="90" width="270" height="44" rx="4" fill="none" stroke="#8a8a8a"/>
+  <rect x="50" y="83" width="150" height="14" fill="#212121"/>
+  <text x="54" y="94" font-size="11" fill="#bdbdbd">Table 1 Starting position</text>
+  <text x="54" y="117" font-size="15" fill="#ffffff">430</text>
+  <text x="276" y="117" font-size="14" fill="#bdbdbd">mm</text>
+
+  <!-- The tables: a name, a row count and a button that opens the table -->
+  <rect x="40" y="150" width="820" height="116" rx="6" fill="#3d3d3d"/>
+  <text x="56" y="176" font-size="11" font-weight="bold" letter-spacing="2" fill="#ffffff">TABLES</text>
+
+  <text x="56" y="207" fill="#ffffff">Manual flooring clamps stations</text>
+  <text x="286" y="207" font-size="11" fill="#bdbdbd">(1)</text>
+  <circle cx="328" cy="203" r="15" fill="#5a5a5a"/>
+  <g fill="none" stroke="#ffffff" stroke-width="1.4">
+    <rect x="321" y="197" width="14" height="12" rx="1"/>
+    <path d="M321 201h14M321 205h14M326 197v12"/>
+  </g>
+
+  <rect x="456" y="186" width="392" height="34" rx="5" fill="none" stroke="#64b5f6" stroke-dasharray="4 3"/>
+  <text x="468" y="207" fill="#ffffff">Clamp ranges (replace the machine file)</text>
+  <text x="748" y="207" font-size="11" fill="#bdbdbd">(2)</text>
+  <circle cx="790" cy="203" r="15" fill="#5a5a5a"/>
+  <g fill="none" stroke="#ffffff" stroke-width="1.4">
+    <rect x="783" y="197" width="14" height="12" rx="1"/>
+    <path d="M783 201h14M783 205h14M788 197v12"/>
+  </g>
+
+  <rect x="44" y="226" width="404" height="34" rx="5" fill="none" stroke="#64b5f6" stroke-dasharray="4 3"/>
+  <text x="56" y="247" fill="#ffffff">Station X ranges (replace the machine file)</text>
+  <text x="362" y="247" font-size="11" fill="#bdbdbd">(1)</text>
+  <circle cx="404" cy="243" r="15" fill="#5a5a5a"/>
+  <g fill="none" stroke="#ffffff" stroke-width="1.4">
+    <rect x="397" y="237" width="14" height="12" rx="1"/>
+    <path d="M397 241h14M397 245h14M402 237v12"/>
+  </g>
+
+  <!-- The switches -->
+  <rect x="40" y="278" width="820" height="94" rx="6" fill="#3d3d3d"/>
+  <text x="56" y="304" font-size="11" font-weight="bold" letter-spacing="2" fill="#ffffff">OPTIONS</text>
+
+  <rect x="64" y="318" width="34" height="14" rx="7" fill="#31688f"/>
+  <circle cx="90" cy="325" r="10" fill="#64b5f6"/>
+  <text x="112" y="330" fill="#ffffff">Use the clamp ranges table</text>
+
+  <rect x="64" y="346" width="34" height="14" rx="7" fill="#31688f"/>
+  <circle cx="90" cy="353" r="10" fill="#64b5f6"/>
+  <text x="112" y="358" fill="#ffffff">Use the station X ranges table</text>
+
+  <!-- The Clamp ranges table, open -->
+  <path d="M750 220v188" fill="none" stroke="#64b5f6" stroke-dasharray="4 3"/>
+  <rect x="110" y="408" width="680" height="216" rx="6" fill="#2a2a2a" stroke="#4a4a4a"/>
+  <text x="130" y="442" font-size="17" fill="#ffffff">Clamp ranges (replace the machine file)</text>
+  <rect x="704" y="424" width="68" height="26" rx="4" fill="none" stroke="#64b5f6"/>
+  <text x="716" y="442" font-size="12" fill="#64b5f6">+  ADD</text>
+
+  <g font-size="11" font-weight="bold" fill="#bdbdbd">
+    <text x="130" y="476">Station number</text>
+    <text x="284" y="476">Clamp number</text>
+    <text x="438" y="476">Minimum</text>
+    <text x="592" y="476">Maximum</text>
+  </g>
+
+  <g fill="none" stroke="#8a8a8a">
+    <rect x="130" y="484" width="142" height="30" rx="4"/>
+    <rect x="284" y="484" width="142" height="30" rx="4"/>
+    <rect x="438" y="484" width="142" height="30" rx="4"/>
+    <rect x="592" y="484" width="142" height="30" rx="4"/>
+    <rect x="130" y="522" width="142" height="30" rx="4"/>
+    <rect x="284" y="522" width="142" height="30" rx="4"/>
+    <rect x="438" y="522" width="142" height="30" rx="4"/>
+    <rect x="592" y="522" width="142" height="30" rx="4"/>
+  </g>
+  <g font-size="14" fill="#ffffff">
+    <text x="140" y="504">2</text>
+    <text x="294" y="504">1</text>
+    <text x="448" y="504">150</text>
+    <text x="602" y="504">900</text>
+    <text x="140" y="542">2</text>
+    <text x="294" y="542">2</text>
+    <text x="448" y="542">1200</text>
+    <text x="602" y="542">2400</text>
+  </g>
+  <g font-size="12" fill="#bdbdbd">
+    <text x="550" y="504">mm</text>
+    <text x="704" y="504">mm</text>
+    <text x="550" y="542">mm</text>
+    <text x="704" y="542">mm</text>
+  </g>
+  <g fill="none" stroke="#64b5f6" stroke-width="1.5">
+    <path d="M752 492h12M754 492v13h8v-13M756 489h4"/>
+    <path d="M752 530h12M754 530v13h8v-13M756 527h4"/>
+  </g>
+
+  <line x1="110" y1="574" x2="790" y2="574" stroke="#4a4a4a"/>
+  <text x="724" y="604" font-size="12" letter-spacing="1" fill="#bdbdbd">CLOSE</text>
+</svg>
